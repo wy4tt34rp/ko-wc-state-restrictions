@@ -3,7 +3,7 @@ Contributors: KO
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.6.6.13
+Stable tag: 1.6.6.19
 Requires Plugins: woocommerce
 
 A custom state-restrictions plugin with Buy With Prime support.
@@ -15,5 +15,8 @@ This plugin restricts standard WooCommerce purchasing flows (Add to Cart, Cart, 
 Prime eligibility is controlled at the variation level (recommended), and is also available for simple products.
 
 == Changelog ==
+= 1.6.6.19 =
+* Remove Mississippi from the approved states for direct website purchases.
+
 = 1.6.6.13 =
 * Fix: JavaScript error (setClasses undefined) that could break product-page logic.

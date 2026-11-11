@@ -2,7 +2,7 @@
 /**
  * Plugin Name: KO – WooCommerce State Restrictions
  * Description: Allows sales only for approved states. Adds a Product-page state selector (with an "Other" option), saves the selection to the Woo session, hides cart/checkout actions when missing or disallowed, and supports Buy With Prime via a “Prime Eligible (Buy With Prime)” checkbox on variations (recommended) and simple products.
- * Version: 1.6.6.15
+ * Version: 1.6.6.19
  * Author: KO
  * Author URI: mailto:6822858@kevinoneill.us
  * Requires Plugins: woocommerce
@@ -16,7 +16,7 @@ class KO_WC_State_Restrictions {
 	 * States you ship/sell to directly.
 	 * Add more later (e.g. 'SC', 'GA', etc.)
 	 */
-	private $allowed_states  = [ 'NC', 'VA', 'DE', 'MT', 'NH', 'OR' ];
+	private $allowed_states  = [ 'AK', 'DE', 'MT', 'NH', 'NC', 'OR', 'VA' ];
 
 	/**
 	 * Sentinel for the “Other” dropdown choice.
